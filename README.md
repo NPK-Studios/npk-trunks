@@ -90,7 +90,7 @@ npm run build
 
 Jump on our Discord: https://discord.gg/npkstudios
 
-A full guide in Polish is in [DOKUMENTACJA.md](DOKUMENTACJA.md).
+Full configuration guide, position editor and integration: https://docs.npkstudios.pl/fivem/npk-trunks
 
 ## 📄 License
 
