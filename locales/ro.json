@@ -1,0 +1,30 @@
+{
+    "progress": {
+        "enter": "Intri în portbagaj",
+        "exit": "Ieși din portbagaj",
+        "put_in": "Se pune în portbagaj",
+        "pull_out": "Se scoate din portbagaj"
+    },
+    "notify": {
+        "cannot_enter": "Nu poți intra în acest portbagaj",
+        "too_fast": "Vehiculul merge prea repede",
+        "locked": "Vehiculul este încuiat",
+        "cannot_put_in": "Nu poți pune jucătorul în acest vehicul"
+    },
+    "target": {
+        "enter": "Intră în portbagaj",
+        "exit": "Ieși din portbagaj",
+        "put_in": "Pune în portbagaj",
+        "pull_out": "Scoate din portbagaj"
+    },
+    "editor": {
+        "position": "Poziție",
+        "rotation": "Rotație",
+        "doors": "Deschide ușile",
+        "confirm": "Confirmă",
+        "cancel": "Anulează"
+    },
+    "command": {
+        "trunk_leave": "Ieși din portbagaj (urgență)"
+    }
+}

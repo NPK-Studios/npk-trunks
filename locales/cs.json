@@ -1,0 +1,30 @@
+{
+    "progress": {
+        "enter": "Lezeš do kufru",
+        "exit": "Vylézáš z kufru",
+        "put_in": "Dávání do kufru",
+        "pull_out": "Vytahování z kufru"
+    },
+    "notify": {
+        "cannot_enter": "Do tohoto kufru nemůžeš",
+        "too_fast": "Vozidlo jede příliš rychle",
+        "locked": "Vozidlo je zamčené",
+        "cannot_put_in": "Hráče nemůžeš dát do tohoto vozidla"
+    },
+    "target": {
+        "enter": "Vlézt do kufru",
+        "exit": "Vylézt z kufru",
+        "put_in": "Dát do kufru",
+        "pull_out": "Vytáhnout z kufru"
+    },
+    "editor": {
+        "position": "Pozice",
+        "rotation": "Rotace",
+        "doors": "Otevřít dveře",
+        "confirm": "Potvrdit",
+        "cancel": "Zrušit"
+    },
+    "command": {
+        "trunk_leave": "Vylézt z kufru (nouzově)"
+    }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "npk-trunks-ui",
+  "version": "1.0.3",
+  "private": true,
+  "description": "Open source NUI (Vue 3) for the npk-trunks FiveM resource",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.5.13",
+    "vuex": "^4.1.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "vite": "^6.0.7"
+  }
+}

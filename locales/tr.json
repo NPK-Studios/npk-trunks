@@ -1,0 +1,30 @@
+{
+    "progress": {
+        "enter": "Bagaja giriyorsun",
+        "exit": "Bagajdan çıkıyorsun",
+        "put_in": "Bagaja koyuluyor",
+        "pull_out": "Bagajdan çıkarılıyor"
+    },
+    "notify": {
+        "cannot_enter": "Bu bagaja giremezsin",
+        "too_fast": "Araç çok hızlı gidiyor",
+        "locked": "Araç kilitli",
+        "cannot_put_in": "Oyuncuyu bu araca koyamazsın"
+    },
+    "target": {
+        "enter": "Bagaja gir",
+        "exit": "Bagajdan çık",
+        "put_in": "Bagaja koy",
+        "pull_out": "Bagajdan çıkar"
+    },
+    "editor": {
+        "position": "Pozisyon",
+        "rotation": "Rotasyon",
+        "doors": "Kapıları aç",
+        "confirm": "Onayla",
+        "cancel": "İptal"
+    },
+    "command": {
+        "trunk_leave": "Bagajdan çık (acil)"
+    }
+}

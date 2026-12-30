@@ -1,0 +1,30 @@
+{
+    "progress": {
+        "enter": "Tu montes dans le coffre",
+        "exit": "Tu sors du coffre",
+        "put_in": "Mise dans le coffre",
+        "pull_out": "Sortie du coffre"
+    },
+    "notify": {
+        "cannot_enter": "Tu ne peux pas entrer dans ce coffre",
+        "too_fast": "Le véhicule roule trop vite",
+        "locked": "Le véhicule est verrouillé",
+        "cannot_put_in": "Tu ne peux pas mettre le joueur dans ce véhicule"
+    },
+    "target": {
+        "enter": "Monter dans le coffre",
+        "exit": "Sortir du coffre",
+        "put_in": "Mettre dans le coffre",
+        "pull_out": "Sortir du coffre"
+    },
+    "editor": {
+        "position": "Position",
+        "rotation": "Rotation",
+        "doors": "Ouvrir les portes",
+        "confirm": "Confirmer",
+        "cancel": "Annuler"
+    },
+    "command": {
+        "trunk_leave": "Sortir du coffre (urgence)"
+    }
+}

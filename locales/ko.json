@@ -1,0 +1,30 @@
+{
+    "progress": {
+        "enter": "트렁크에 들어가는 중",
+        "exit": "트렁크에서 나오는 중",
+        "put_in": "트렁크에 넣는 중",
+        "pull_out": "트렁크에서 꺼내는 중"
+    },
+    "notify": {
+        "cannot_enter": "이 트렁크에는 들어갈 수 없습니다",
+        "too_fast": "차량이 너무 빠릅니다",
+        "locked": "차량이 잠겨 있습니다",
+        "cannot_put_in": "이 차량에 플레이어를 넣을 수 없습니다"
+    },
+    "target": {
+        "enter": "트렁크에 들어가기",
+        "exit": "트렁크에서 나오기",
+        "put_in": "트렁크에 넣기",
+        "pull_out": "트렁크에서 꺼내기"
+    },
+    "editor": {
+        "position": "위치",
+        "rotation": "회전",
+        "doors": "문 열기",
+        "confirm": "확인",
+        "cancel": "취소"
+    },
+    "command": {
+        "trunk_leave": "트렁크에서 나오기 (긴급)"
+    }
+}

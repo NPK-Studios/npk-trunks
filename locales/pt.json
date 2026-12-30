@@ -1,0 +1,30 @@
+{
+    "progress": {
+        "enter": "Entrando no porta-malas",
+        "exit": "Saindo do porta-malas",
+        "put_in": "Colocando no porta-malas",
+        "pull_out": "Tirando do porta-malas"
+    },
+    "notify": {
+        "cannot_enter": "Você não pode entrar neste porta-malas",
+        "too_fast": "O veículo está rápido demais",
+        "locked": "O veículo está trancado",
+        "cannot_put_in": "Você não pode colocar o jogador neste veículo"
+    },
+    "target": {
+        "enter": "Entrar no porta-malas",
+        "exit": "Sair do porta-malas",
+        "put_in": "Colocar no porta-malas",
+        "pull_out": "Tirar do porta-malas"
+    },
+    "editor": {
+        "position": "Posição",
+        "rotation": "Rotação",
+        "doors": "Abrir portas",
+        "confirm": "Confirmar",
+        "cancel": "Cancelar"
+    },
+    "command": {
+        "trunk_leave": "Sair do porta-malas (emergência)"
+    }
+}

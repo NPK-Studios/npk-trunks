@@ -1,0 +1,30 @@
+{
+    "progress": {
+        "enter": "Climbing into the trunk",
+        "exit": "Getting out of the trunk",
+        "put_in": "Putting into the trunk",
+        "pull_out": "Pulling out of the trunk"
+    },
+    "notify": {
+        "cannot_enter": "You can't get into this trunk",
+        "too_fast": "The vehicle is moving too fast",
+        "locked": "The vehicle is locked",
+        "cannot_put_in": "You can't put the player in this vehicle"
+    },
+    "target": {
+        "enter": "Get in the trunk",
+        "exit": "Get out of the trunk",
+        "put_in": "Put in the trunk",
+        "pull_out": "Pull out of the trunk"
+    },
+    "editor": {
+        "position": "Position",
+        "rotation": "Rotation",
+        "doors": "Open doors",
+        "confirm": "Confirm",
+        "cancel": "Cancel"
+    },
+    "command": {
+        "trunk_leave": "Get out of the trunk (emergency)"
+    }
+}

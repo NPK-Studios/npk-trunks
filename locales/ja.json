@@ -1,0 +1,30 @@
+{
+    "progress": {
+        "enter": "トランクに入っています",
+        "exit": "トランクから出ています",
+        "put_in": "トランクに入れています",
+        "pull_out": "トランクから引き出しています"
+    },
+    "notify": {
+        "cannot_enter": "このトランクには入れません",
+        "too_fast": "車両の速度が速すぎます",
+        "locked": "車両はロックされています",
+        "cannot_put_in": "このプレイヤーをこの車両に入れられません"
+    },
+    "target": {
+        "enter": "トランクに入る",
+        "exit": "トランクから出る",
+        "put_in": "トランクに入れる",
+        "pull_out": "トランクから引き出す"
+    },
+    "editor": {
+        "position": "位置",
+        "rotation": "回転",
+        "doors": "ドアを開ける",
+        "confirm": "確定",
+        "cancel": "キャンセル"
+    },
+    "command": {
+        "trunk_leave": "トランクから出る（緊急）"
+    }
+}

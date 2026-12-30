@@ -1,0 +1,30 @@
+{
+    "progress": {
+        "enter": "Bemászol a csomagtartóba",
+        "exit": "Kiszállsz a csomagtartóból",
+        "put_in": "Berakás a csomagtartóba",
+        "pull_out": "Kihúzás a csomagtartóból"
+    },
+    "notify": {
+        "cannot_enter": "Ebbe a csomagtartóba nem szállhatsz be",
+        "too_fast": "A jármű túl gyorsan halad",
+        "locked": "A jármű zárva van",
+        "cannot_put_in": "A játékost nem rakhatod ebbe a járműbe"
+    },
+    "target": {
+        "enter": "Beszállás a csomagtartóba",
+        "exit": "Kiszállás a csomagtartóból",
+        "put_in": "Berakás a csomagtartóba",
+        "pull_out": "Kihúzás a csomagtartóból"
+    },
+    "editor": {
+        "position": "Pozíció",
+        "rotation": "Forgatás",
+        "doors": "Ajtók nyitása",
+        "confirm": "Megerősítés",
+        "cancel": "Mégse"
+    },
+    "command": {
+        "trunk_leave": "Kiszállás a csomagtartóból (vészhelyzet)"
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "progress": {
+        "enter": "Stai entrando nel bagagliaio",
+        "exit": "Stai uscendo dal bagagliaio",
+        "put_in": "Mettendo nel bagagliaio",
+        "pull_out": "Tirando fuori dal bagagliaio"
+    },
+    "notify": {
+        "cannot_enter": "Non puoi entrare in questo bagagliaio",
+        "too_fast": "Il veicolo va troppo veloce",
+        "locked": "Il veicolo è chiuso",
+        "cannot_put_in": "Non puoi mettere il giocatore in questo veicolo"
+    },
+    "target": {
+        "enter": "Entra nel bagagliaio",
+        "exit": "Esci dal bagagliaio",
+        "put_in": "Metti nel bagagliaio",
+        "pull_out": "Tira fuori dal bagagliaio"
+    },
+    "editor": {
+        "position": "Posizione",
+        "rotation": "Rotazione",
+        "doors": "Apri portiere",
+        "confirm": "Conferma",
+        "cancel": "Annulla"
+    },
+    "command": {
+        "trunk_leave": "Esci dal bagagliaio (emergenza)"
+    }
+}

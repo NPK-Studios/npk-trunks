@@ -1,0 +1,30 @@
+{
+    "progress": {
+        "enter": "Je klimt in de kofferbak",
+        "exit": "Je stapt uit de kofferbak",
+        "put_in": "In de kofferbak stoppen",
+        "pull_out": "Uit de kofferbak halen"
+    },
+    "notify": {
+        "cannot_enter": "Je kunt niet in deze kofferbak",
+        "too_fast": "Het voertuig rijdt te snel",
+        "locked": "Het voertuig is op slot",
+        "cannot_put_in": "Je kunt de speler niet in dit voertuig stoppen"
+    },
+    "target": {
+        "enter": "In de kofferbak stappen",
+        "exit": "Uit de kofferbak stappen",
+        "put_in": "In de kofferbak stoppen",
+        "pull_out": "Uit de kofferbak halen"
+    },
+    "editor": {
+        "position": "Positie",
+        "rotation": "Rotatie",
+        "doors": "Deuren openen",
+        "confirm": "Bevestigen",
+        "cancel": "Annuleren"
+    },
+    "command": {
+        "trunk_leave": "Uit de kofferbak stappen (nood)"
+    }
+}

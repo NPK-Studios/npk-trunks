@@ -1,0 +1,30 @@
+{
+    "progress": {
+        "enter": "Kliver in i bagageluckan",
+        "exit": "Kliver ur bagageluckan",
+        "put_in": "Lägger in i bagageluckan",
+        "pull_out": "Drar ut ur bagageluckan"
+    },
+    "notify": {
+        "cannot_enter": "Du kan inte gå in i den här bagageluckan",
+        "too_fast": "Fordonet kör för fort",
+        "locked": "Fordonet är låst",
+        "cannot_put_in": "Du kan inte lägga spelaren i det här fordonet"
+    },
+    "target": {
+        "enter": "Kliv in i bagageluckan",
+        "exit": "Kliv ur bagageluckan",
+        "put_in": "Lägg i bagageluckan",
+        "pull_out": "Dra ut ur bagageluckan"
+    },
+    "editor": {
+        "position": "Position",
+        "rotation": "Rotation",
+        "doors": "Öppna dörrar",
+        "confirm": "Bekräfta",
+        "cancel": "Avbryt"
+    },
+    "command": {
+        "trunk_leave": "Kliv ur bagageluckan (nödläge)"
+    }
+}

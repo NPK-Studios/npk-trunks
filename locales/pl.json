@@ -1,0 +1,30 @@
+{
+    "progress": {
+        "enter": "Wchodzisz do bagażnika",
+        "exit": "Wysiadanie z bagażnika",
+        "put_in": "Wrzucanie do bagażnika",
+        "pull_out": "Wyciąganie z bagażnika"
+    },
+    "notify": {
+        "cannot_enter": "Nie możesz wejść do tego bagażnika",
+        "too_fast": "Pojazd porusza się za szybko",
+        "locked": "Pojazd jest zamknięty",
+        "cannot_put_in": "Nie możesz wrzucić gracza do tego pojazdu"
+    },
+    "target": {
+        "enter": "Wejdź do bagażnika",
+        "exit": "Wyjdź z bagażnika",
+        "put_in": "Wrzuć do bagażnika",
+        "pull_out": "Wyciągnij z bagażnika"
+    },
+    "editor": {
+        "position": "Pozycja",
+        "rotation": "Rotacja",
+        "doors": "Otwórz drzwi",
+        "confirm": "Potwierdź",
+        "cancel": "Anuluj"
+    },
+    "command": {
+        "trunk_leave": "Wychodzi z bagażnika (awaryjnie)"
+    }
+}

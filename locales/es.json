@@ -1,0 +1,30 @@
+{
+    "progress": {
+        "enter": "Entrando en el maletero",
+        "exit": "Saliendo del maletero",
+        "put_in": "Metiendo en el maletero",
+        "pull_out": "Sacando del maletero"
+    },
+    "notify": {
+        "cannot_enter": "No puedes entrar en este maletero",
+        "too_fast": "El vehículo va demasiado rápido",
+        "locked": "El vehículo está cerrado",
+        "cannot_put_in": "No puedes meter al jugador en este vehículo"
+    },
+    "target": {
+        "enter": "Entrar en el maletero",
+        "exit": "Salir del maletero",
+        "put_in": "Meter en el maletero",
+        "pull_out": "Sacar del maletero"
+    },
+    "editor": {
+        "position": "Posición",
+        "rotation": "Rotación",
+        "doors": "Abrir puertas",
+        "confirm": "Confirmar",
+        "cancel": "Cancelar"
+    },
+    "command": {
+        "trunk_leave": "Salir del maletero (emergencia)"
+    }
+}

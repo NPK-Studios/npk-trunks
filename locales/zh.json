@@ -1,0 +1,30 @@
+{
+    "progress": {
+        "enter": "正在进入后备箱",
+        "exit": "正在离开后备箱",
+        "put_in": "正在放入后备箱",
+        "pull_out": "正在从后备箱拉出"
+    },
+    "notify": {
+        "cannot_enter": "你无法进入这个后备箱",
+        "too_fast": "车辆速度过快",
+        "locked": "车辆已上锁",
+        "cannot_put_in": "你无法把该玩家放进这辆车"
+    },
+    "target": {
+        "enter": "进入后备箱",
+        "exit": "离开后备箱",
+        "put_in": "放入后备箱",
+        "pull_out": "从后备箱拉出"
+    },
+    "editor": {
+        "position": "位置",
+        "rotation": "旋转",
+        "doors": "打开车门",
+        "confirm": "确认",
+        "cancel": "取消"
+    },
+    "command": {
+        "trunk_leave": "离开后备箱（紧急）"
+    }
+}

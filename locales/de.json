@@ -1,0 +1,30 @@
+{
+    "progress": {
+        "enter": "Steigst in den Kofferraum",
+        "exit": "Steigst aus dem Kofferraum",
+        "put_in": "Wird in den Kofferraum gelegt",
+        "pull_out": "Wird aus dem Kofferraum gezogen"
+    },
+    "notify": {
+        "cannot_enter": "Du kannst nicht in diesen Kofferraum",
+        "too_fast": "Das Fahrzeug ist zu schnell",
+        "locked": "Das Fahrzeug ist abgeschlossen",
+        "cannot_put_in": "Du kannst den Spieler nicht in dieses Fahrzeug legen"
+    },
+    "target": {
+        "enter": "In den Kofferraum steigen",
+        "exit": "Aus dem Kofferraum steigen",
+        "put_in": "In den Kofferraum legen",
+        "pull_out": "Aus dem Kofferraum ziehen"
+    },
+    "editor": {
+        "position": "Position",
+        "rotation": "Rotation",
+        "doors": "Türen öffnen",
+        "confirm": "Bestätigen",
+        "cancel": "Abbrechen"
+    },
+    "command": {
+        "trunk_leave": "Aus dem Kofferraum steigen (Notfall)"
+    }
+}
